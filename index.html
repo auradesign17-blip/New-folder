@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>CashFlow Realty — Rental Cash Flow Exchange</title>
+  <link rel="stylesheet" href="assets/styles.css"/>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <div class="logo"></div>
+        <div><b>CashFlow Realty</b><div class="small">ABO — Advance Booking of Rentals</div></div>
+      </a>
+      <nav class="menu">
+        <a data-nav href="how-it-works.html">How it works</a>
+        <a data-nav href="owners.html">For owners</a>
+        <a data-nav href="investors.html">For investors</a>
+        <a data-nav href="risk.html">Risk</a>
+        <a data-nav href="terms.html">Terms</a>
+        <a data-nav href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="kicker">Short-term • Escrow-based • Transparent</div>
+          <h1 class="h1">Turn rental income into predictable cash flow.</h1>
+          <p class="lead">
+            CashFlow Realty facilitates short-term advance booking of rental receivables between property owners and investors.
+            We are a neutral intermediary — not a lender, not a guarantor, and not a fund manager.
+          </p>
+
+          <div class="trust-strip">
+            <div class="pill">No loans</div>
+            <div class="pill">No interest</div>
+            <div class="pill">No pooled funds</div>
+            <div class="pill">Escrow-based</div>
+            <div class="pill">Short-cycle</div>
+          </div>
+
+          <div class="cta-row">
+            <a class="btn primary" href="owners.html">I'm a Property Owner →</a>
+            <a class="btn" href="investors.html">I'm an Investor →</a>
+            <a class="btn ghost" href="how-it-works.html">See how it works</a>
+          </div>
+
+          <hr class="sep"/>
+
+          <div class="notice">
+            <b>Important:</b> Returns depend on tenant rental payments and are not guaranteed. Please read the
+            <a href="risk.html" style="text-decoration:underline">Risk Disclosure</a> before proceeding.
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>ABO Cycle (Example)</h3>
+          <p class="small">
+            Investor prepays a portion of 3 months' rent via escrow and receives rent share for 4 months.
+            The cycle ends automatically. Re-entry requires a fresh agreement.
+          </p>
+          <hr class="sep"/>
+          <div class="grid3" style="grid-template-columns:1fr">
+            <div class="card" style="background:rgba(255,255,255,.03)">
+              <h3>Key Features</h3>
+              <ul class="list">
+                <li>Occupied properties only</li>
+                <li>Lease validity beyond cycle period</li>
+                <li>Owner + tenant due diligence</li>
+                <li>Escrow routing + buffer reserve</li>
+              </ul>
+            </div>
+            <div class="card" style="background:rgba(255,255,255,.03)">
+              <h3>Fees (Transparent)</h3>
+              <ul class="list">
+                <li>Owner: 4% of 3-month advance (per cycle)</li>
+                <li>Investor: 7% of profit month (only if realized)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="kicker">Why this exists</div>
+      <h2 class="h2">Liquidity for owners. Cash flow for investors.</h2>
+      <div class="grid3">
+        <div class="card">
+          <h3>For Owners</h3>
+          <p>Access future rent today without taking a loan. Short cycles. Clear documentation.</p>
+        </div>
+        <div class="card">
+          <h3>For Investors</h3>
+          <p>Short-term exposure to rental cash flow with defined entry/exit and full transparency.</p>
+        </div>
+        <div class="card">
+          <h3>For Trust</h3>
+          <p>Escrow-based routing, due diligence, and clear risk disclosures — no hype, no hidden terms.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="small">© <span id="y"></span> CashFlow Realty. All rights reserved.</div>
+        <div class="small">
+          <a href="privacy.html">Privacy</a> ·
+          <a href="terms.html">Terms</a> ·
+          <a href="risk.html">Risk Disclosure</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>document.getElementById("y").textContent=new Date().getFullYear();</script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

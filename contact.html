@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Contact — CashFlow Realty</title>
+  <link rel="stylesheet" href="assets/styles.css"/>
+</head>
+<body>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html"><div class="logo"></div><div><b>CashFlow Realty</b><div class="small">ABO — Advance Booking of Rentals</div></div></a>
+    <nav class="menu">
+      <a data-nav href="how-it-works.html">How it works</a>
+      <a data-nav href="owners.html">For owners</a>
+      <a data-nav href="investors.html">For investors</a>
+      <a data-nav href="risk.html">Risk</a>
+      <a data-nav href="terms.html">Terms</a>
+      <a data-nav href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="section">
+    <div class="kicker">Get started</div>
+    <h1 class="h2">Contact</h1>
+    <p class="lead">For v1 onboarding, send your details and we'll share the document checklist and next steps.</p>
+
+    <div class="grid3" style="grid-template-columns:1fr 1fr;gap:14px">
+      <div class="card">
+        <h3>Send a request</h3>
+        <form class="form" onsubmit="return submitForm(event)">
+          <div>
+            <label>Your name</label>
+            <input id="name" required placeholder="Full name"/>
+          </div>
+          <div>
+            <label>Email or phone</label>
+            <input id="contact" required placeholder="Email or phone"/>
+          </div>
+          <div>
+            <label>I'm a…</label>
+            <input id="role" required placeholder="Owner / Investor"/>
+          </div>
+          <div>
+            <label>Message</label>
+            <textarea id="msg" required placeholder="Tell us about your property or what you're looking for…"></textarea>
+          </div>
+          <button class="btn primary" type="submit">Generate message →</button>
+          <p class="small">This form generates a message you can copy and send to WhatsApp/email. (No backend yet.)</p>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>Quick notes</h3>
+        <ul class="list">
+          <li>Occupied properties only</li>
+          <li>Lease must remain valid through the cycle</li>
+          <li>KYC + risk acknowledgment required</li>
+          <li>Escrow-based payment routing</li>
+        </ul>
+        <hr class="sep"/>
+        <div class="notice">
+          <b>Reminder:</b> We do not guarantee returns or payments. Please read the <a href="risk.html" style="text-decoration:underline">Risk Disclosure</a>.
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h3>Generated message</h3>
+      <p class="small" id="out">Fill the form and click "Generate message".</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="small">© <span id="y"></span> CashFlow Realty.</div>
+      <div class="small"><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="risk.html">Risk</a></div>
+    </div>
+  </footer>
+</main>
+
+<script>
+document.getElementById("y").textContent=new Date().getFullYear();
+function submitForm(e){
+  e.preventDefault();
+  const t = `Hello CashFlow Realty,\n\nName: ${name.value}\nContact: ${contact.value}\nRole: ${role.value}\n\nMessage:\n${msg.value}\n\n(Prepared from the website contact form)`;
+  document.getElementById("out").textContent = t;
+  return false;
+}
+</script>
+<script src="assets/app.js"></script>
+</body>
+</html>
